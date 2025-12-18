@@ -1,0 +1,131 @@
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth; /* smooth scrolling */
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+/* HEADER */
+.main-nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+.logo-img {
+    height: 50px;
+    width: auto;
+}
+
+.menu a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.menu a:hover {
+    color: #0b5ed7;
+}
+
+.consult-btn {
+    background: #0b5ed7;
+    color: #fff !important;
+    padding: 8px 15px;
+    border-radius: 4px;
+}
+
+.consult-btn:hover {
+    background: #084298;
+}
+
+/* SECTIONS */
+.section {
+    padding: 100px 40px;
+    min-height: 400px;
+}
+
+/* HOME */
+.home {
+    position: relative;  /* needed for overlay */
+    min-height: 100vh;
+    background-image: url("STUDYABROAD.jpg"); /* your image path */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+}
+
+.home::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.5);  /* semi-transparent black overlay */
+    z-index: 0;
+}
+
+.home h1, .home p {
+    position: relative;
+    z-index: 1;  /* text above the overlay */
+     text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+}
+.home h1 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.home p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+
+/* ABOUT */
+.about-section {
+    background: #fff;
+}
+
+/* SERVICES */
+#services {
+    background: #f4f6f8;
+}
+
+/* GALLERY */
+#gallery {
+    background: #fff;
+    min-height: 50px; /* Increase height from 400px to 600px */
+    padding: 50px 40px;
+}
+
+/* CONTACT */
+#contact {
+    background: #f4f6f8;
+}
+
+/* HEADING STYLES */
+h1, h2 {
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style: disc;
+    margin-left: 20px;
+}
